@@ -1,5 +1,5 @@
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
-import { BrowserRouter, Route, Routes } from 'react-router';
+import { HashRouter, Route, Routes } from 'react-router';
 import Home from './pages/Home';
 import Gallery from './pages/Gallery';
 import News from './pages/News';
@@ -12,7 +12,7 @@ const queryClient = new QueryClient();
 const App = () => {
   return (
     <QueryClientProvider client={queryClient}>
-      <BrowserRouter>
+      <HashRouter>
         <Nav />
         <Routes>
           <Route index path="/" element={<Home />} />
@@ -21,7 +21,7 @@ const App = () => {
           <Route path="gallery" element={<Gallery />} />
           <Route path="submit" element={<Submit />} />
         </Routes>
-      </BrowserRouter>
+      </HashRouter>
     </QueryClientProvider>
   );
 };
