@@ -15,7 +15,7 @@ const App = () => {
       <BrowserRouter>
         <Nav />
         <Routes>
-          <Route index element={<Home />} />
+          <Route index path="/" element={<Home />} />
           <Route path="work" element={<Work />} />
           <Route path="news" element={<News />} />
           <Route path="gallery" element={<Gallery />} />
