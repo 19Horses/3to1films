@@ -1,7 +1,6 @@
 import { Link } from 'react-router';
 
 export const Nav = () => {
-  // nav with links to home, work, news, gallery, submit
   return (
     <nav>
       <Link to="/">Home</Link>
