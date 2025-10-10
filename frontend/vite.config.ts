@@ -10,7 +10,7 @@ const vitestConfig: VitestUserConfigInterface = {
 };
 
 export default defineConfig({
-  base: './',
   plugins: [react()],
+  base: '/3to1films/',
   ...vitestConfig,
 });
