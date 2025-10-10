@@ -15,11 +15,11 @@ const App = () => {
       <BrowserRouter>
         <Nav />
         <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/work" element={<Work />} />
-          <Route path="/news" element={<News />} />
-          <Route path="/gallery" element={<Gallery />} />
-          <Route path="/submit" element={<Submit />} />
+          <Route index element={<Home />} />
+          <Route path="work" element={<Work />} />
+          <Route path="news" element={<News />} />
+          <Route path="gallery" element={<Gallery />} />
+          <Route path="submit" element={<Submit />} />
         </Routes>
       </BrowserRouter>
     </QueryClientProvider>
