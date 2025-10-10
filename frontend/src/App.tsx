@@ -12,7 +12,7 @@ const queryClient = new QueryClient();
 const App = () => {
   return (
     <QueryClientProvider client={queryClient}>
-      <HashRouter basename={import.meta.env.VITE_BASE_NAME}>
+      <HashRouter basename={import.meta.env.BASE_URL}>
         <Nav />
         <Routes>
           <Route index path="/" element={<Home />} />

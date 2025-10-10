@@ -10,10 +10,7 @@ const vitestConfig: VitestUserConfigInterface = {
 };
 
 export default defineConfig({
-  base: '/3to1films/',
+  base: './',
   plugins: [react()],
-  define: {
-    'import.meta.env.VITE_BASE_NAME': '"/3to1films"',
-  },
   ...vitestConfig,
 });
