@@ -1,7 +1,7 @@
-import { useGetTest } from '../queries/useGetTests';
+import { useGetPost } from '../queries/useGetPosts';
 
 function Home() {
-  const { data, isLoading, isError } = useGetTest();
+  const { data, isLoading, isError } = useGetPost();
 
   console.log(data);
 

@@ -2,27 +2,27 @@ import { useQuery } from '@tanstack/react-query';
 import { getApiUrl } from '../sanityIntegration';
 import axios from 'axios';
 
-export type TestType = {
+export type PostType = {
   _id: number;
-  test: string;
+  title: string;
 };
 
 const query = `
-  *[_type == 'test']{
-  test,
+  *[_type == 'post']{
+  title,
   _id
 }
 `;
 
-const getTest = async (): Promise<{ result: TestType[] }> => {
+const getPost = async (): Promise<{ result: PostType[] }> => {
   const response = await axios.get(getApiUrl(query));
   return response.data;
 };
 
-export const useGetTest = () => {
+export const useGetPost = () => {
   return useQuery({
-    queryKey: ['testData'],
-    queryFn: getTest,
+    queryKey: ['postData'],
+    queryFn: getPost,
     select: (res) => res.result,
   });
 };
