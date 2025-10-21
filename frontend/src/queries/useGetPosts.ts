@@ -5,11 +5,21 @@ import axios from 'axios';
 export type PostType = {
   _id: number;
   title: string;
+  director: string;
+  synposis: string;
+  exhibitionDate: string;
+  credits: string;
+  image: string;
 };
 
 const query = `
-  *[_type == 'post']{
+  *[_type == 'exhibitedFilm']{
   title,
+  director,
+  exhibitionDate,
+  synposis,
+  credits,
+  "image": image.asset->url,
   _id
 }
 `;
